@@ -1,19 +1,25 @@
-/* Styles for Mobile devices */
+/* Контейнер: обмежує ширину і дає бічні відступи (за макетом) */
+
+/* Mobile: від 375px */
 .container {
-  min-width: 320px;
+  width: 100%;
   max-width: 375px;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 0 20px;
 }
-/* Styles for Tablet devices */
-@media only screen and (min-width: 768px) {
+
+/* Tablet: від 768px */
+@media screen and (min-width: 768px) {
   .container {
     max-width: 768px;
+    padding: 0 32px;
   }
 }
-/* Styles for Desktop devices */
-@media only screen and (min-width: 1200px) {
+
+/* Desktop: від 1440px */
+@media screen and (min-width: 1440px) {
   .container {
-    max-width: 1200px;
+    max-width: 1440px;
+    padding: 0 64px;
   }
 }
