@@ -1,0 +1,124 @@
+/* ===========================
+   The Process — секція "Процес роботи"
+   Спершу стилі для мобільних (від 375px),
+   потім зміни для планшета і десктопа.
+   =========================== */
+
+/* Уся секція: відступи зверху і знизу */
+.process {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+/* Обгортка: заголовок і список один під одним, проміжок 32px */
+.process__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Заголовок секції "From Concept to Reality." */
+.process__title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Список етапів: етапи один під одним, проміжок 16px */
+.process__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Один етап: цифра ліворуч, текст праворуч */
+.process__item {
+  display: flex;
+  gap: 24px;
+}
+
+/* Цифра: колонка шириною 24px, під нею лінія */
+.process__number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+  width: 24px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Вертикальна риска під цифрою — псевдоелемент */
+.process__number::after {
+  content: '';
+  flex-grow: 1;
+  width: 2px;
+  background-color: #000000;
+}
+
+/* В останнього етапу риски немає */
+.process__item:last-child .process__number::after {
+  display: none;
+}
+
+/* Заголовок і текст етапу: один під одним, проміжок 16px */
+.process__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Заголовок етапу */
+.process__subtitle {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Текст етапу */
+.process__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ===== Планшет: від 768px ===== */
+@media screen and (min-width: 768px) {
+  /* Заголовок ліворуч, список праворуч */
+  .process__wrapper {
+    flex-direction: row;
+  }
+
+  /* Ліва колонка із заголовком має фіксовану ширину */
+  .process__title {
+    flex-shrink: 0;
+    width: 151px;
+  }
+
+  /* Більший проміжок між цифрою і текстом */
+  .process__item {
+    gap: 40px;
+  }
+}
+
+/* ===== Десктоп: від 1440px ===== */
+@media screen and (min-width: 1440px) {
+  .process {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+
+  .process__title {
+    width: 416px;
+    font-size: 48px;
+  }
+
+  .process__number {
+    font-size: 48px;
+  }
+
+  .process__subtitle {
+    font-size: 20px;
+  }
+}
