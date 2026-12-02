@@ -1,19 +1,16 @@
-/**
-  |============================
-  | include css partials with
-  | default @import url()
-  |============================
-*/
-/* Common styles */
+/* ===== Спільні стилі (для всього сайту) ===== */
 @import url('./reset.css');
 @import url('./base.css');
 @import url('./container.css');
-@import url('./animations.css');
 
-/* Sections style */
+/* ===== Секції — у порядку, як на сторінці ===== */
 @import url('./header.css');
-@import url('./vite-promo.css');
-@import url('./badges.css');
+@import url('./hero.css');
+/* manifesto.css (Беата) додається в її PR */
 @import url('./process.css');
-@import url('./back-link.css');
+@import url('./works.css');
+@import url('./principles.css');
+@import url('./materials.css');
+@import url('./testimonials.css');
+@import url('./contacts.css');
 @import url('./footer.css');
