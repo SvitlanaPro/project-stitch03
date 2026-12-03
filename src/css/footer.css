@@ -1,1 +1,152 @@
-/* Footer — стилі секції. Класи починаються з .footer */
+/* Footer */
+.footer {
+  padding: 48px 0;
+}
+
+.footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer__brand {
+  display: inline-flex;
+  align-items: center;
+  width: 84px;
+  height: 36px;
+}
+
+.footer__brand-symbol {
+  position: relative;
+  flex: 0 0 27.429px;
+  width: 27.429px;
+  height: 27.429px;
+}
+
+.footer__brand-symbol img {
+  position: absolute;
+  top: 3.317px;
+  left: 2.286px;
+}
+
+.footer__brand-name {
+  margin-left: 2.571px;
+  font-size: 20.571px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.footer__nav-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.footer__nav-link {
+  display: block;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.footer__social-list {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer__social-link {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.footer__credits {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer__divider {
+  flex: 0 0 1px;
+}
+
+.footer__copyright {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media screen and (min-width: 768px) {
+  .footer__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 32px;
+    row-gap: 40px;
+  }
+
+  .footer__brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .footer__nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .footer__social-list {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .footer__nav-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px 32px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .footer {
+    padding: 80px 0;
+  }
+
+  .footer__inner {
+    gap: 80px;
+  }
+
+  .footer__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+  }
+
+  .footer__nav {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .footer__brand,
+  .footer__social-list {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .footer__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .footer__social-list {
+    justify-self: end;
+  }
+}
