@@ -1,1 +1,32 @@
-/* Testimonials — стилі секції. Класи починаються з .testimonials */
+.testimonials {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+.container {
+
+}
+.testimonials_container {
+
+}
+.testimonials_title{
+  display: flex;
+  justify-content: center;
+}
+.testimonials_list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  list-style: none;
+}
+.testimonials_list_item {
+  border: 1px solid #000000;
+  padding: 32px;
+  width: 640px;
+}
+.testimonials_list_content {
+padding-top: 32px;
+
+}
+.testimonials_list_author {
+
+}
