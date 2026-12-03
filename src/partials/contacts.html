@@ -1,4 +1,76 @@
 <!-- ContactsForm — Тім Зубарєв -->
 <section class="contacts" id="contacts">
-  <div class="container"></div>
+  <div class="container">
+    <div class="contacts-component">
+      <div class="contacts-content">
+        <h2 class="contacts-title">Bring Your Vision to Life</h2>
+        <p class="contacts-subtitle">
+          You're in the right place. Share your thoughts with us, and we'll
+          collaborate to make your concept a reality.
+        </p>
+
+        <form class="contacts-form">
+          <div class="contacts-item">
+            <label class="contacts-label" for="name">Name*</label>
+            <input
+              class="contacts-input"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              required
+              minlength="5"
+              maxlength="64"
+            />
+            <span class="contacts-error">Error Text</span>
+          </div>
+
+          <div class="contacts-item">
+            <label class="contacts-label" for="email">Email*</label>
+            <input
+              class="contacts-input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your email"
+              required
+              pattern="^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$"
+            />
+            <span class="contacts-error">Error Text</span>
+          </div>
+
+          <div class="contacts-item">
+            <label class="contacts-label" for="your-vision"
+              >Describe Your Vision</label
+            >
+            <textarea
+              class="contacts-textarea"
+              id="your-vision"
+              name="message"
+              placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+              maxlength="500"
+            ></textarea>
+          </div>
+
+          <button class="contacts-btn" type="submit">
+            Start the Conversation
+          </button>
+        </form>
+      </div>
+
+      <div class="contacts-thumb">
+        <img
+          class="contacts-image"
+          src="../img/contacts/placeholder-image@1x.jpg"
+          srcset="
+            ../img/contacts/placeholder-image@1x.jpg 1x,
+            ../img/contacts/placeholder-image@2x.jpg 2x
+          "
+          alt="Sketchbook with clothing sketches among fabric swatches"
+          width="335"
+          height="566"
+        />
+      </div>
+    </div>
+  </div>
 </section>
