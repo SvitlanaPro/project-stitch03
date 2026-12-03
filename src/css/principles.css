@@ -1,1 +1,123 @@
 /* Our Principles — стилі секції. Класи починаються з .principles */
+.principles .container {
+  padding: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 335px;
+  margin: 64px auto;
+}
+
+.principles .content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.principles .section-title {
+  margin-top: 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 100%;
+}
+
+.principles .title {
+  font-weight: 700;
+  font-size: 36px;
+  max-width: 100%;
+}
+
+.principles .description {
+  font-weight: 400;
+  font-size: 16px;
+  max-width: 100%;
+}
+
+.principles .list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 32px;
+  margin: 8px 0;
+  max-width: 100%;
+}
+
+.principles .list-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 100%;
+}
+
+.principles .list-title {
+  font-weight: 700;
+  font-size: 18px;
+  max-width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .principles .container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
+  .principles .content {
+    justify-content: flex-start;
+  }
+
+  .principles .list {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .principles .image {
+    width: 704px;
+    height: 750px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .principles .container {
+    max-width: 1440px;
+    align-items: center;
+    flex-direction: row;
+    gap: 80px;
+    padding: 0 64px;
+  }
+
+  .principles .content {
+    max-width: 616px;
+    justify-content: flex-start;
+  }
+
+  .principles .title {
+    font-size: 48px;
+  }
+
+  .principles .description {
+    font-size: 18px;
+  }
+
+  .principles .list {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .principles .list-title {
+    font-size: 20px;
+  }
+
+  .principles .image {
+    width: 616px;
+    height: 657px;
+  }
+}
