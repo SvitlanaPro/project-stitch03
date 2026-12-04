@@ -1,1 +1,95 @@
 /* Hero — стилі секції. Класи починаються з .hero */
+
+/* ===== Мобільна версія (від 320px) ===== */
+.hero {
+  padding: 64px 0; /* відступи зверху і знизу секції */
+}
+
+.hero__container {
+  display: flex;
+  flex-direction: column; /* текст зверху, фото знизу */
+  gap: 40px; /* відстань між текстом і фото */
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column; /* заголовок над текстом */
+  gap: 24px;
+}
+
+.hero__title {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* кнопка не розтягується на планшеті й десктопі */
+  gap: 32px; /* відстань між текстом і кнопкою */
+}
+
+.hero__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.hero__link {
+  display: flex;
+  justify-content: center; /* текст кнопки по центру */
+  width: 100%; /* на мобільному кнопка на всю ширину */
+  padding: 12px 24px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff;
+  background-color: #000000;
+  border: 1px solid #000000;
+  /* плавна зміна кольорів при наведенні */
+  transition:
+    color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* При наведенні мишкою або фокусі з клавіатури кнопка "інвертується" */
+.hero__link:hover,
+.hero__link:focus {
+  color: #000000;
+  background-color: #ffffff;
+}
+
+.hero__image {
+  width: 100%; /* фото на всю ширину контейнера */
+}
+
+/* ===== Планшет (від 768px) ===== */
+@media screen and (min-width: 768px) {
+  .hero__content {
+    flex-direction: row; /* заголовок і текст поруч, у дві колонки */
+    gap: 80px;
+  }
+
+  .hero__title,
+  .hero__info {
+    flex: 1 1 0; /* обидві колонки однакової ширини */
+  }
+
+  .hero__link {
+    width: auto; /* кнопка тільки по ширині тексту */
+  }
+}
+
+/* ===== Десктоп (від 1440px) ===== */
+@media screen and (min-width: 1440px) {
+  .hero {
+    padding: 112px 0;
+  }
+
+  .hero__title {
+    font-size: 56px;
+  }
+
+  .hero__text {
+    font-size: 18px;
+  }
+}

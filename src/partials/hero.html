@@ -1,4 +1,35 @@
-<!-- Hero — Світлана Прос -->
+<!-- Hero — Світлана Прос (доробив Михайло) -->
 <section class="hero" id="hero">
-  <div class="container"></div>
+  <div class="container hero__container">
+    <!-- Верхня частина: заголовок + текст з кнопкою -->
+    <div class="hero__content">
+      <!-- h1 — головний заголовок сторінки, на сайті він лише один -->
+      <h1 class="hero__title">Clothing Designed for One. You.</h1>
+
+      <div class="hero__info">
+        <p class="hero__text">
+          Forget the ordinary. We create exceptional, made-to-measure pieces
+          designed exclusively for your story. Tell us your idea, and let’s
+          craft something timeless, together.
+        </p>
+        <!-- Кнопка веде до секції The Process, тому це посилання <a>, а не <button> -->
+        <a class="hero__link" href="#process">How It Works</a>
+      </div>
+    </div>
+
+    <!-- Фото: браузер сам вибирає потрібний розмір файлу з srcset -->
+    <img
+      class="hero__image"
+      src="./img/hero/hero-1312.jpg"
+      srcset="
+        ./img/hero/hero-335.jpg   335w,
+        ./img/hero/hero-704.jpg   704w,
+        ./img/hero/hero-1312.jpg 1312w
+      "
+      sizes="(min-width: 1440px) 1312px, (min-width: 768px) 704px, 335px"
+      alt="Two people in custom patchwork jackets smiling in a sunlit studio"
+      width="1312"
+      height="738"
+    />
+  </div>
 </section>
