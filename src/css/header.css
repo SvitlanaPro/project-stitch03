@@ -130,6 +130,8 @@
 
 @media screen and (max-width: 1439px) {
   .header-container {
+    box-sizing: border-box;
+    max-width: 832px;
     gap: 14px;
     padding: 0 32px;
   }
@@ -149,6 +151,7 @@
 
 @media screen and (max-width: 767.98px) {
   .header-container {
+    max-width: 415px;
     min-height: 72px;
     justify-content: space-between;
     padding: 0 20px;
@@ -193,7 +196,7 @@
   .header.open .header-creation {
     position: absolute;
     top: -57px;
-    right: 87px;
+    right: max(87px, calc((100% - 832px) / 2 + 87px));
   }
 
   .header.open .header-nav-list {
