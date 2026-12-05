@@ -117,6 +117,10 @@
   display: block;
 }
 
+.header:has(.header-mobile-menu.is-open) .header-menu-toggle {
+  display: none;
+}
+
 .header-mobile-menu {
   position: fixed;
   top: 0;
@@ -302,12 +306,13 @@
   }
 
   .header-mobile-menu {
-    position: absolute;
-    top: 100%;
+    position: fixed;
+    top: 72px;
     right: 0;
+    bottom: 0;
     left: 0;
-    z-index: 1;
-    height: calc(100vh - 72px);
+    z-index: 100;
+    height: auto;
     transform: translateY(-100%);
     visibility: hidden;
     transition: transform 300ms ease-out, visibility 0s linear 300ms;
