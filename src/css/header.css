@@ -7,11 +7,11 @@
 
 .header:has(.header-mobile-menu.is-open) {
   position: fixed;
-  
+
   top: 0;
   right: 0;
   left: 0;
-  z-index: 101;
+  z-index: 100;
 }
 
 .header-container {
