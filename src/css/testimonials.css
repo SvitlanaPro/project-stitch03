@@ -1,6 +1,7 @@
 /* ================= MOBILE ================= */
 .testimonials {
-padding: 64px 20px;
+padding-top: 64px;
+padding-bottom: 64px;
 }
 .testimonials__title {
 max-width: 560px;
@@ -41,9 +42,6 @@ line-height: 1.5;
 
 /* ================= TABLET ================= */
 @media (min-width: 768px) {
-.testimonials {
-padding: 64px 32px;
-}
 .testimonials__list {
 grid-template-columns: repeat(2, 1fr);
 gap: 32px;
@@ -53,7 +51,8 @@ gap: 32px;
 /* ================= DESKTOP ================= */
 @media (min-width: 1440px){
 .testimonials{
-padding: 112px 64px;
+padding-top: 112px;
+padding-bottom: 112px;
 }
 .testimonials__title{
 max-width: 560px;
