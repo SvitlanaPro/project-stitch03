@@ -1,5 +1,8 @@
 /* Our Principles — стилі секції. Класи починаються з .principles */
-
+.principles {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
 .principles .container {
   display: flex;
   align-items: flex-start;
@@ -63,9 +66,6 @@
 }
 
 @media screen and (min-width: 768px) {
-  .principles .container {
-    padding: 0 32px;
-  }
   .principles .content {
     justify-content: flex-start;
   }
@@ -82,11 +82,14 @@
 }
 
 @media screen and (min-width: 1440px) {
+  .principles {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
   .principles .container {
     align-items: center;
     flex-direction: row;
     gap: 80px;
-    padding: 0 64px;
   }
 
   .principles .content {
