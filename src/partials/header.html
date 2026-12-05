@@ -1,7 +1,5 @@
 <header class="header">
   <div class="container header-container">
-    <input class="header-menu-checkbox" id="header-menu-toggle" type="checkbox" />
-
     <a class="header-logo" href="./">
       <svg class="header-logo-icon" width="36" height="33" >
         <use href="./img/symbol-defs.svg#header-logo"></use>
@@ -21,31 +19,46 @@
       <a class="header-creation" href="#contacts">Start Your Creation</a>
     </nav>
 
-    <label class="header-menu-toggle" for="header-menu-toggle" aria-label="Open menu">
+    <button class="header-menu-toggle" type="button">
       <svg class="header-menu-icon" width="24" height="24">
         <use href="./img/symbol-defs.svg#header-burger"></use>
       </svg>
-    </label>
+    </button>
 
-    <div class="header-mobile-menu" id="header-mobile-menu">
+    <nav
+      class="header-mobile-menu is-open"
+      id="header-mobile-menu"
+    >
       <div class="header-mobile-menu-container">
-        <label class="header-mobile-menu-close" for="header-menu-toggle" aria-label="Close menu">
+        <button class="header-mobile-menu-close" type="button">
           <svg width="24" height="24">
             <use href="./img/symbol-defs.svg#close"></use>
           </svg>
-        </label>
+        </button>
 
         <ul class="header-mobile-menu-list">
-          <li><a class="header-nav-link" href="#manifesto">Manifesto</a></li>
-          <li><a class="header-nav-link" href="#process">The Process</a></li>
-          <li><a class="header-nav-link" href="#works">Our Works</a></li>
-          <li><a class="header-nav-link" href="#principles">Our Principles</a></li>
-          <li><a class="header-nav-link" href="#materials">Materials</a></li>
-          <li><a class="header-nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="header-mobile-menu-item">
+            <a class="header-mobile-menu-link" href="#manifesto">Manifesto</a>
+          </li>
+          <li class="header-mobile-menu-item">
+            <a class="header-mobile-menu-link" href="#process">The Process</a>
+          </li>
+          <li class="header-mobile-menu-item">
+            <a class="header-mobile-menu-link" href="#works">Our Works</a>
+          </li>
+          <li class="header-mobile-menu-item">
+            <a class="header-mobile-menu-link" href="#principles">Our Principles</a>
+          </li>
+          <li class="header-mobile-menu-item">
+            <a class="header-mobile-menu-link" href="#materials">Materials</a>
+          </li>
+          <li class="header-mobile-menu-item">
+            <a class="header-mobile-menu-link" href="#testimonials">Testimonials</a>
+          </li>
         </ul>
 
         <a class="header-creation" href="#contacts">Start Your Creation</a>
       </div>
-    </div>
+    </nav>
   </div>
 </header> 
