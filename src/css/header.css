@@ -69,18 +69,21 @@
   font-size: 16px;
   line-height: 1.4;
   text-decoration: none;
-  transition: opacity 250ms ease-in-out;
+  /* плавна зміна прозорості при наведенні та фокусі */
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.header-nav-link:hover {
+.header-nav-link:hover,
+.header-nav-link:focus {
   opacity: 0.7;
   cursor: pointer;
 }
 
 .header-creation {
   display: inline-flex;
-  min-width: 177px;
-  padding: 10px 20px;
+  /* 175×40, як у Figma: 7 + 24 (текст) + 7 + 2 (рамка) = 40px */
+  min-width: 175px;
+  padding: 7px 20px;
   border: 1px solid transparent;
   color: #fff;
   background-color: #000;
@@ -88,10 +91,14 @@
   line-height: 1.5;
   text-align: center;
   text-decoration: none;
-  transition: color 250ms ease-in-out, background-color 250ms ease-in-out, border-color 250ms ease-in-out;
+  transition:
+    color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.header-creation:hover {
+.header-creation:hover,
+.header-creation:focus {
   border-color: #000;
   color: #000;
   background-color: #fff;
@@ -104,8 +111,9 @@
 
 .header-menu-toggle {
   display: none;
-  width: 42px;
-  height: 42px;
+  /* 40×40, як у Figma */
+  width: 40px;
+  height: 40px;
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
@@ -114,10 +122,13 @@
   color: #000;
   background-color: #fff;
   cursor: pointer;
-  transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  transition:
+    color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.header-menu-toggle:hover {
+.header-menu-toggle:hover,
+.header-menu-toggle:focus {
   color: #fff;
   background-color: #000;
 }
@@ -139,8 +150,8 @@
   width: 100%;
   height: 100%;
   background-color: #fff;
-  transition: 300ms ease-out;
-  transition-property: transform;
+  /* меню плавно виїжджає, коли додається клас is-open */
+  transition: transform 300ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header-mobile-menu.is-open {
@@ -166,8 +177,8 @@
   background-color: transparent;
   border: none;
   cursor: pointer;
-  transition: 300ms ease-out;
-  transition-property: color;
+  /* при наведенні змінюється opacity, тому анімуємо саме її */
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header-mobile-menu-list {
@@ -186,11 +197,13 @@
   line-height: 1.2;
   letter-spacing: -0.03em;
   color: #000;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header-mobile-menu-link:hover,
-.header-mobile-menu-link:focus-visible,
-.header-mobile-menu-close:hover {
+.header-mobile-menu-link:focus,
+.header-mobile-menu-close:hover,
+.header-mobile-menu-close:focus {
   opacity: 0.7;
 }
 
@@ -246,7 +259,9 @@
     
     transform: translateY(-100%);
     visibility: hidden;
-    transition: transform 300ms ease-out, visibility 0s linear 300ms;
+    transition:
+      transform 300ms cubic-bezier(0.4, 0, 0.2, 1),
+      visibility 0s linear 300ms;
   }
 
   .header-mobile-menu.is-open {
@@ -284,11 +299,12 @@
   }
 
   .header-mobile-menu-close {
-    top: -57px;
+    /* 16px від верху: (72 - 40) / 2 — кнопка рівно по центру хедера */
+    top: -56px;
     right: max(32px, calc((100% - 832px) / 2 + 64px));
     display: flex;
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
     align-items: center;
     justify-content: center;
     border: 1px solid #000;
@@ -329,7 +345,9 @@
     height: auto;
     transform: translateY(-100%);
     visibility: hidden;
-    transition: transform 300ms ease-out, visibility 0s linear 300ms;
+    transition:
+      transform 300ms cubic-bezier(0.4, 0, 0.2, 1),
+      visibility 0s linear 300ms;
   }
 
   .header-mobile-menu.is-open {
@@ -364,11 +382,12 @@
   }
 
   .header-mobile-menu-close {
-    top: -57px;
+    /* 16px від верху: (72 - 40) / 2 — кнопка рівно по центру хедера */
+    top: -56px;
     right: 20px;
     display: flex;
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
     align-items: center;
     justify-content: center;
     border: 1px solid #000;
