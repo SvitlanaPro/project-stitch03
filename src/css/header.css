@@ -8,13 +8,10 @@
 .header-container {
   display: flex;
   width: 100%;
-  max-width: 1440px;
   min-height: 72px;
   box-sizing: border-box;
   align-items: center;
   gap: 32px;
-  margin: 0 auto;
-  padding: 0 64px;
 }
 
 .header-logo {
@@ -204,9 +201,7 @@
 @media screen and (max-width: 1439px) {
   .header-container {
     box-sizing: border-box;
-    max-width: 832px;
     gap: 14px;
-    padding: 0 32px;
   }
 
   .header-logo {
@@ -290,10 +285,8 @@
 
 @media screen and (max-width: 767.98px) {
   .header-container {
-    max-width: 415px;
     min-height: 72px;
     justify-content: space-between;
-    padding: 0 20px;
   }
 
   .header-logo {

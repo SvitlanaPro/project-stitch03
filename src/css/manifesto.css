@@ -1,0 +1,54 @@
+.manifesto {
+  padding: 64px 0;
+}
+.manifesto-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.manifesto-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000;
+  margin-bottom: 24px;
+}
+.manifesto-text {
+  font-family: 'Roboto', sans-serif;
+  color: #000;
+}
+.manifesto-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 48px;
+  row-gap: 64px;
+}
+.manifesto-item {
+  width: calc((100% - 48px) / 2);
+}
+.manifesto-subtitle {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.3;
+  color: #000;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+@media (min-width: 768px) {
+  .title-container {
+    max-width: 380px;
+  }
+}
+@media (min-width: 1440px) {
+  .manifesto-wrapper {
+    flex-direction: row;
+    gap: 80px;
+  }
+  .title-container {
+    flex-shrink: 0;
+    width: 380px;
+  }
+}

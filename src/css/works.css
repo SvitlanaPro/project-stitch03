@@ -1,1 +1,83 @@
 /* Our Works — стилі секції. Класи починаються з .works */
+/* ===========================
+   The Workss — секція "Наші роботи"
+   Спершу стилі для мобільних (від 375px),
+   потім зміни для планшета і десктопа.
+   =========================== */
+/*Обгортка секції*/
+.works {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+.works-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+/* Заголовок секції */
+.works-title {
+  margin-bottom: 24px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  text-align: center;
+  justify-content: center;
+}
+/*Абзац*/
+.works-text {
+  margin-bottom: 40px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  justify-content: center;
+}
+/*Список робіт*/
+.works-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Планшет: від 768px ===== */
+@media screen and (min-width: 768px) {
+  .works-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .works-item {
+    position: relative;
+    width: calc ((100% - 12px) / 2);
+  }
+  .works-image {
+    width: 346px;
+  }
+}
+
+/* ===== Десктоп: від 1440px ===== */
+@media screen and (min-width: 1440px) {
+  .works {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+  .works-title {
+    width: 768px;
+    font-size: 48px;
+    align-self: center;
+  }
+  .works-text {
+    width: 768px;
+    font-size: 18px;
+    align-self: center;
+  }
+  .works-image {
+    width: 634px;
+  }
+  .works-item {
+    width: calc((100% - 12px) / 2);
+  }
+  .works-list {
+    width: 100%;
+    justify-content: center;
+  }
+}
