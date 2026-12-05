@@ -113,7 +113,7 @@
 
 .contacts-btn:hover,
 .contacts-btn:focus {
-  background-color: transparent;
+  background-color: #fff;
   color: #000;
 }
 
