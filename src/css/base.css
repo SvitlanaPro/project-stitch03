@@ -7,6 +7,11 @@
 }
 
 /* Базові стилі сторінки */
+/* Плавна прокрутка до секцій при кліку на посилання меню (#process, #works...) */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: var(--font-family);
   font-size: 16px;
