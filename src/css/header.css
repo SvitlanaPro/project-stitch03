@@ -274,19 +274,21 @@
   }
   .header-mobile-menu-container {
     box-sizing: border-box;
-    padding: 24px 20px 52px;
+    /* як у Figma: посилання починаються на 10px нижче хедера */
+    padding: 10px 32px 40px;
   }
 
+  /* фіксовані відступи за макетом замість space-between */
   .header-mobile-menu-list {
     display: flex;
-    height: 100%;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 16px;
     margin: 0;
   }
 
-  .header-mobile-menu-item:not(:last-child) {
-    margin-bottom: 0;
+  /* кожен пункт 48px заввишки: 12 + 24 (текст) + 12 */
+  .header-mobile-menu-item {
+    padding: 12px 0;
   }
 
   .header-mobile-menu-link {
