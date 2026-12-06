@@ -1,4 +1,3 @@
-
 .header {
   position: relative;
   color: #000;
@@ -162,6 +161,7 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  position: relative;
   padding: 72px 20px 40px;
 }
 
@@ -185,10 +185,6 @@
   margin-bottom: auto;
   padding: 0;
   list-style: none;
-}
-
-.header-mobile-menu-item:not(:last-child) {
-  margin-bottom: 24px;
 }
 
 .header-mobile-menu-link {
@@ -256,7 +252,7 @@
     left: 0;
     z-index: 100;
     height: auto;
-    
+
     transform: translateY(-100%);
     visibility: hidden;
     transition:
@@ -271,9 +267,14 @@
   }
 
   .header-mobile-menu-container {
+    width: 100%;
+    max-width: 832px; /* ширина контейнера з макету */
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  .header-mobile-menu-container {
     box-sizing: border-box;
     padding: 24px 20px 52px;
-    
   }
 
   .header-mobile-menu-list {
@@ -357,6 +358,8 @@
   }
 
   .header-mobile-menu-container {
+    max-width: 395px;
+    margin: 0 auto;
     box-sizing: border-box;
     padding: 24px 20px 40px;
   }
@@ -364,12 +367,13 @@
   .header-mobile-menu-list {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 16px;
     margin: 0;
   }
 
-  .header-mobile-menu-item:not(:last-child) {
-    margin-bottom: 0;
+  .header-mobile-menu-item {
+    padding: 12px 0;
+    margin: 0 auto;
   }
 
   .header-mobile-menu-link {
@@ -401,7 +405,6 @@
     align-items: center;
     padding: 0 20px;
   }
-
 }
 
 @media screen and (min-width: 1440px) {
