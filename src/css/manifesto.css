@@ -51,4 +51,8 @@
     flex-shrink: 0;
     width: 380px;
   }
+  .manifesto {
+    padding-top: 112px;
+     padding-bottom: 112px;
+  }
 }
